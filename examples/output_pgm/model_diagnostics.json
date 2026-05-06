@@ -1,0 +1,21 @@
+{
+  "control_count": 4,
+  "residual_mean": -10.245000000000001,
+  "residual_min": -10.555555555555557,
+  "residual_max": -9.934444444444445,
+  "residual_range": 0.6211111111111123,
+  "plane_a_m_per_m": 0.06555555555555515,
+  "plane_b_m_per_m": -0.5555555555555571,
+  "plane_c_m": -10.0,
+  "slope_mm_per_km_x": 65555.55555555514,
+  "slope_mm_per_km_y": -555555.5555555571,
+  "slope_total_mm_per_km": 559409.9625255535,
+  "fit_rmse": 0.0,
+  "fit_max_abs_error": 0.0,
+  "loo_plane_rmse": 8.881784197001252e-16,
+  "loo_mean_rmse": 0.37293997501703535,
+  "hull_area": 1.0,
+  "decay_distance": 1.0,
+  "clamp_margin": 0.03,
+  "geometry_warning": "正常"
+}
